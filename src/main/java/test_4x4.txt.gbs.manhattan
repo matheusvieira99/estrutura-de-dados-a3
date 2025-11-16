@@ -1,0 +1,8 @@
+ALGORITMO: GBS
+HEURISTICA: Manhattan
+ORIGEM: (0,0)
+DESTINO: (2,2)
+CAMINHO: (0,0) -> (0,1) -> (1,1) -> (2,1) -> (2,2)
+CUSTO: 8
+NOS EXPANDIDOS: 6
+TEMPO (ms): 0.0000
